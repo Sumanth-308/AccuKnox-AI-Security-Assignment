@@ -100,6 +100,18 @@ The work is organized into three problem statements covering Python programming,
 - Handles duplicate entries using a unique email constraint.
 - Uses parameterized SQL queries.
 
+### Task 4 - Most Complex Python Code
+
+**File:** [TestPilot AI - backend/scanner.py](https://github.com/Sumanth-308/TestPilot-AI/blob/master/backend/scanner.py)
+
+- Dynamically inspects website DOM structures, identifies interactive elements and collects information to support automated test generation.
+
+### Task 5 - Most Complex Database Code
+
+**File:** [TestPilot AI - backend/main.py](https://github.com/Sumanth-308/TestPilot-AI/blob/master/backend/main.py)
+
+- Implements the FastAPI backend and handles database operations, including storing and retrieving project and scan information using SQLite.
+
 ---
 
 ## 02 · AI, ML, LLMs & Vector Databases
